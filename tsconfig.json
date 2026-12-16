@@ -70,7 +70,15 @@
     ] // Enable Next.js TypeScript plugin
   },
   // Files to include/exclude from the project
-  "exclude": ["node_modules", "**/*.spec.ts", "**/*.e2e.ts"],
+  "exclude": [
+    "node_modules",
+    "**/*.spec.ts",
+    "**/*.e2e.ts",
+    ".agents",
+    ".claude",
+    ".continue",
+    ".github"
+  ],
   "include": [
     "next-env.d.ts",
     "**/*.ts",
