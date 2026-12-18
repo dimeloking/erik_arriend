@@ -18,9 +18,8 @@ const baseConfig: NextConfig = {
   agentRules: false,
   experimental: {
     turbopackRustReactCompiler: true,
-    turbopackGc: true,
     turbopackLazyDynamicImports: true,
-    agentUpgrade: 'latest',
+    agentUpgrade: false, // 16.5+ writes an AGENTS.md block when enabled; security alerts come from the SessionStart hook
   },
   logging: {
     browserToTerminal: process.env.BROWSER_TO_TERMINAL_DISABLED !== 'true',
